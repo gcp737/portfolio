@@ -1,0 +1,13 @@
+# Mac OS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environment variables
+.env
+
+# Log files
+*.log
+
+# Node modules
+node_modules/
